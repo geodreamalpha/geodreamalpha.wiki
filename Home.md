@@ -1,5 +1,3 @@
-Welcome to the software-engineering-team-project-7-foot-leprechauns wiki!
-
 WELCOME TO THE 7 FOOT LEPRECHAUNS GITHUB WIKI
 
 ## Project Description
