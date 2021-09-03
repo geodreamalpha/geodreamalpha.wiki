@@ -37,6 +37,10 @@ Developer - Blake Ottinger bio8674@uncw.edu
 * The user will be able to increase stats of their companion character as rewards for completing above minigames/challenges [Aaron Schwartz]
 
 
+## User Roles
+
+* User/Player - The only user role of the apps. Players can log in and play the game created by developers. 
+
 ## Data Required
 
 * We will need user's information to log in: email, password.
