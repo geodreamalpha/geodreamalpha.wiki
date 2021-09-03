@@ -20,7 +20,7 @@ Developer - Blake Ottinger bio8674@uncw.edu
 ## Feature List
 
 * The user can create an account on the desktop app [Nick Preston]
-* The user account keeps track of save game progress with a database [Nick Preston]
+* The user account keeps track of save game progress with a database [Nick Preston & Blake Ottinger]
 * The user can log into their account and access pertinent account info on the desktop app [Nick Preston]
 * The desktop app will reflect stat increases from the mobile app (see below) [Blake Ottinger]
 
@@ -28,7 +28,7 @@ Developer - Blake Ottinger bio8674@uncw.edu
 * The system will create a randomly-generated field and dungeon to encourage replayability [Tyler Anderson]
 * The system will generate random turn-based encounters [Tyler Anderson & Jake Aldridge]
 * The system will provide combat gameplay mechanics to interact with random encounters [Tyler Anderson & Jake Aldridge]
-* The user will be able to talk/interact with Non-Player Characters (NPCs) [Blake Ottinger]
+* ~~The user will be able to talk/interact with Non-Player Characters (NPCs) [Blake Ottinger]~~
 
 * The user can log into their account and access pertinent account info on the mobile app [Aaron Schwartz]
 * The user will be able to view stats of their companion character in the mobile app [Aaron Schwartz]
