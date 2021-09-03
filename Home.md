@@ -19,8 +19,8 @@ Developer - Blake Ottinger bio8674@uncw.edu
 
 ## Feature List
 
-* The user can create an account on the desktop app [Nick Preston]
-* The user account keeps track of save game progress with a database [Nick Preston & Blake Ottinger]
+* The user can create an account on the desktop app [Nick Preston & Blake Ottinger]
+* The user account keeps track of save game progress with a database [Nick Preston]
 * The user can log into their account and access pertinent account info on the desktop app [Nick Preston & Blake Ottinger]
 * The desktop app will reflect stat increases from the mobile app (see below) [Nick Preston & Blake Ottinger]
 
