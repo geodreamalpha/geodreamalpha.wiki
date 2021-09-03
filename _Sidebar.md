@@ -1,4 +1,4 @@
-<details>
+<details open>
 <summary>[[Home]]</summary>
 <ul>
 <li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki#project-description">Project Description</a></li>
@@ -12,12 +12,12 @@
 </ul>
 </details>
 
-<details>
+<details open>
 <summary>[[Prototypes]]</summary>
 <ul>
 <li>
 <details>
-<summary>[[Desktop]]</summary>
+<summary><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/Prototypes#desktop">Desktop</a></summary>
 <ul>
 <li>Prototype Pages Coming Soon</li>
 </ul>
@@ -26,7 +26,7 @@
 
 <li>
 <details>
-<summary>[[Mobile]]</summary>
+<summary><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/Prototypes#mobile">Mobile</a></summary>
 <ul>
 <li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/The-user-can-log-into-their-account-and-access-pertinent-account-info-on-the-mobile-app">The user can log into their account and access pertinent account info on the mobile app</a></li>
 
