@@ -25,7 +25,7 @@ Developer - Blake Ottinger bio8674@uncw.edu
 * The desktop app will reflect stat increases from the mobile app (see below) [Nick Preston & Blake Ottinger]
 
 * The user can move the character around the 3D world [Jake Aldridge]
-* The system will create a randomly-generated field and dungeon to encourage replayability [Tyler Anderson]
+* The system will create a randomly-generated field ~~and dungeon~~ to encourage replayability [Tyler Anderson]
 * The system will _procedurally spawn enemies_ ~~generate random turn-based encounters~~ [Tyler Anderson & Jake Aldridge]
 * The system will provide combat gameplay mechanics to interact with _enemies in real time_ ~~random encounters~~ [Tyler Anderson & Jake Aldridge]
 * ~~The user will be able to talk/interact with Non-Player Characters (NPCs) [Blake Ottinger]~~
