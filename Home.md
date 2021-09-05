@@ -2,7 +2,7 @@ WELCOME TO THE 7 FOOT LEPRECHAUNS GITHUB WIKI
 
 ## Project Description
 
-Our project is a throwback turn-based 3D RPG made with Unity coupled with a companion mobile app. The game will provide entertainment through an interesting world and challenging bosses. The mobile app will connect to the desktop game to allow the player to level up a companion character on the go through simple minigames and walking challenges.
+Our project is a throwback _real-time_ ~~turn-based~~ 3D RPG made with Unity coupled with a companion mobile app. The game will provide entertainment through an interesting world and challenging _enemies_ ~~bosses~~. The mobile app will connect to the desktop game to allow the player to level up a companion character on the go through simple minigames and walking challenges.
 
 ## Team Communication
 
