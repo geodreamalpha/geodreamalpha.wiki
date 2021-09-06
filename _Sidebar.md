@@ -20,6 +20,9 @@
 <summary><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/Prototypes#desktop">Desktop</a></summary>
 <ul>
 <li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/The-user-can-create-an-account-on-the-desktop-app">The user can create an account on the desktop app</a></li>
+<li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/The-user-account-keeps-track-of-save-game-progress-with-a-database">The user account keeps track of save game progress with a database</a></li>
+<li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/The-user-can-log-into-their-account-and-access-pertinent-account-info-on-the-desktop-app">The user can log into their account and access pertinent account info on the desktop app</a></li>
+<li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/The-desktop-app-will-reflect-stat-increases-from-the-mobile-app">The desktop app will reflect stat increases from the mobile app</a></li>
 </ul>
 </details>
 </li>
