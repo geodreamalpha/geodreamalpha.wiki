@@ -4,7 +4,7 @@ This page outlines the prototypes for both the mobile and desktop applications, 
 * Example link: [Link Text](full-URL-of-wiki-page)
 
 ## Desktop:
-* [The user can create an account on the desktop app]
+* [The user can create an account on the desktop app](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/The-user-can-create-an-account-on-the-desktop-app)
 
 ## Mobile: 
 
