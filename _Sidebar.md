@@ -31,7 +31,11 @@
 <details>
 <summary><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/Prototypes#mobile">Mobile</a></summary>
 <ul>
-<li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/The-user-can-log-into-their-account-and-access-pertinent-account-info-on-the-mobile-app">The user can log into their account and access pertinent account info on the mobile app</a></li>
+<li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/Mobile-Log-in">Mobile Log-in</a></li>
+<li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/Stats-Page">Stats Page</a></li>
+<li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/Strength-Minigame">Strength Minigame</a></li>
+<li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/Walking-Challenge">Walking Challenge</a></li>
+<li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/Minigame-Challenge-Rewards">Minigame-Challenge-Rewards</a></li>
 
 </ul>
 </details>
