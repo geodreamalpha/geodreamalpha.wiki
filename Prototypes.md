@@ -12,5 +12,9 @@ This page outlines the prototypes for both the mobile and desktop applications, 
 ## Mobile: 
 
 
-* [The user can log into their account and access pertinent account info on the mobile app](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/The-user-can-log-into-their-account-and-access-pertinent-account-info-on-the-mobile-app)
+* [Mobile Log-In](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/Mobile-Log-in)
+* [Stats Page](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/Stats-Page)
+* [Strength Minigame](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/Strength-Minigame)
+* [Walking Challenge](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/Walking-Challenge)
+* [Minigame Challenge Rewards](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/Minigame-Challenge-Rewards)
  
