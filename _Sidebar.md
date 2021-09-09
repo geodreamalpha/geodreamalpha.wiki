@@ -1,4 +1,4 @@
-details open>
+<details open>
 <summary><a class="internal present" href="/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/Home" rel="nofollow">Home</a></summary>
 <ul>
 <li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki#project-description" rel="nofollow">Project Description</a></li>
