@@ -1,6 +1,7 @@
-### Feature Description
+### Feature Descriptions
 
-The mobile app system will provide minigame(s) to the user
+* The mobile app system will provide minigame(s) to the user
+* The user will be able to increase stats of their companion character as rewards for completing above minigames/challenges
 
 ### Scenarios
 
