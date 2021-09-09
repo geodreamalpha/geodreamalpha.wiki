@@ -4,9 +4,9 @@
 * This includes the ability to move around enemies, and use a weapon to damage them
 ### Scenarios
 
-* User encounters an enemies. They use movement and their weapon to kill the enemy. 
-* User is attacked by an enemy and loses health. They are still able to continue fighting the enemy and kill it. 
-* User is attacked by an enemy and loses all their health. They respawn at their respawn location. 
+* User encounters an enemies. They use movement and their weapon to kill the enemy 
+* User is attacked by an enemy and loses health. They are still able to continue fighting the enemy and kill it 
+* User is attacked by an enemy and loses all their health. They respawn at their respawn location
 
 ### Prototype Sketch
 Created by Jake Aldridge 
