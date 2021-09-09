@@ -1,16 +1,16 @@
 ### Feature Descriptions
 
-* The mobile app system will provide other kinds of challenges (i.e. "Walk one mile") to the user
-* The user will be able to increase stats of their companion character as rewards for completing above minigames/challenges
+* The player is able to move their character around within the game environment. 
+* This movement includes moving the characters position, and changing the camera angle to view the environment in real-time. 
 
 ### Scenarios
 
-* User selects a walking challenge as a challenge to complete; app starts tracking progress
-* User re-selects a walking challenge or selects a different challenge to cancel acceptance of current challenge
-* User completes challenge and gets a pop-up
+* User enters the game world and moves to a new location
+* User changes the camera angle in order to get a better view of an object they are viewing. 
+* User moves while changing camera angle to get a better view while fighting an enemy. 
 
 ### Prototype Sketch
-Created by Aaron Schwartz
+Created by Jake Aldridge 
 
 [[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/images/walking_challenge_prototype.jpg]]
 
