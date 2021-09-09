@@ -4,30 +4,23 @@ The mobile app system will provide minigame(s) to the user
 
 ### Scenarios
 
-* User clicks the button
-* User enters invalid log-in info and is unsuccessful in logging in
-* User clicks on "Sign up info" button to see information about how to sign up on desktop
+* User plays the minigame (clicks the button to flip the image of the companion character lifting weights and slowly increase stat bar)
+* User clicks on pop up after filling bar and is taken to account page
 
 ### Prototype Sketch
-Created by Aaron Schwartz & Jake Aldridge
-
-![Prototype Drawing 1](https://imgur.com/lurbmWz)
+Created by Aaron Schwartz
 
 ### Data required 
-* User's email and passwords (from Google Firebase).
-* Information about how to sign up for the game via desktop.
-* User's account username and companion stats to display on account page.
+* User's companion stat to display on account page.
+* Amount of clicks it takes to fill up the bar for each level, as well as how many clicks user has already done.
 
 ### Possible user actions
-* User inputs email and password for sign in
-* User clicks sign in button to attempt to sign in
-* User clicks "how to sign up" button to learn how to sign up
-* From the "how to sign up" page, the user can click the "go back" button
-* From the account page, the user can use the hamburger menu to go to other pages/navigate the app
+* User clicks on button rapidly to play game
+* User clicks on pop up after filling bar to go to account page
+* The user can use the hamburger menu to go to other pages/navigate the app
 
 ### System actions/reactions
-* The system displays appropriate errors in the case of invalid log-in credentials
-* The system takes the user to their account page in the case of valid sign-in
-* The system takes the user to a page detailing how to sign up
-* The system can return to the sign in page via the "go back" button
-* The system will slide over a menu that links to other app pages when the hamburger is pressed.
+* The system flips the picture between two photos for each click of the button
+* The bar will slowly fill to track progress towards stat increase
+* When bar is filled, a pop-up will congratulate player and link to their account page.
+* Hamburger menu will slide over to navigate user to other pages (see Mobile sign-in prototype)
