@@ -11,7 +11,7 @@
 ### Prototype Sketch
 Created by Jake Aldridge 
 
-[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/images/real-time-combat]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/images/real-time-combat.jpg]]
 
 ### Data required 
 * User location in game 
