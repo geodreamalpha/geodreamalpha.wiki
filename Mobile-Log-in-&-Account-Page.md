@@ -12,7 +12,7 @@
 ### Prototype Sketch
 Created by Aaron Schwartz
 
-
+![](https://imgur.com/lurbmWz)
 
 ### Data required 
 * User's email and passwords (from Google Firebase).
