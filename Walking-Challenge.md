@@ -11,7 +11,7 @@ The mobile app system will provide other kinds of challenges (i.e. "Walk one mil
 ### Prototype Sketch
 Created by Aaron Schwartz
 
-[[walking_challenge_prototype.jpg]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/images/walking_challenge_prototype.jpg]]
 
 ### Data required 
 * User's companion stat to display on page.
