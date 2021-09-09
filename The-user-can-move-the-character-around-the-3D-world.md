@@ -12,7 +12,7 @@
 ### Prototype Sketch
 Created by Jake Aldridge 
 
-[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/images/walking_challenge_prototype.jpg]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/images/3rd-person-movement.jpg]]
 
 ### Data required 
 * User location in game 
