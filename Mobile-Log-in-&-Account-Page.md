@@ -1,4 +1,4 @@
-### Feature Description 
+### Feature Descriptions
 
 * The user can log into their account and access pertinent account info on the mobile app
 * The user will be able to view stats of their companion character in the mobile app
