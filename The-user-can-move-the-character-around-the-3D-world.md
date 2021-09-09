@@ -1,13 +1,13 @@
 ### Feature Descriptions
 
-* The player is able to move their character around within the game environment. 
-* This movement includes moving the characters position, and changing the camera angle to view the environment in real-time. 
+* The player is able to move their character around within the game environment
+* This movement includes moving the characters position, and changing the camera angle to view the environment in real-time
 
 ### Scenarios
 
 * User enters the game world and moves to a new location
-* User changes the camera angle in order to get a better view of an object they are viewing. 
-* User moves while changing camera angle to get a better view while fighting an enemy. 
+* User changes the camera angle in order to get a better view of an object they are viewing
+* User moves while changing camera angle to get a better view while fighting an enemy
 
 ### Prototype Sketch
 Created by Jake Aldridge 
@@ -22,7 +22,7 @@ Created by Jake Aldridge
 ### Possible user actions
 * User moves the mouse to change the camera angle 
 * User uses WASD to move in a certain direction
-* User presses spacebar/shift/ctrl to jump/sprint/crouch.  
+* User presses spacebar/shift/ctrl to jump/sprint/crouch
 
 ### System actions/reactions
 * The system changes user location within the game based on input 
