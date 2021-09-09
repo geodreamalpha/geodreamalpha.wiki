@@ -1,3 +1,33 @@
-Feature: The mobile app system will provide minigames to the user
+### Feature Description
 
-Prototype: 
+The mobile app system will provide minigame(s) to the user
+
+### Scenarios
+
+* User clicks the button
+* User enters invalid log-in info and is unsuccessful in logging in
+* User clicks on "Sign up info" button to see information about how to sign up on desktop
+
+### Prototype Sketch
+Created by Aaron Schwartz & Jake Aldridge
+
+![Prototype Drawing 1](https://imgur.com/lurbmWz)
+
+### Data required 
+* User's email and passwords (from Google Firebase).
+* Information about how to sign up for the game via desktop.
+* User's account username and companion stats to display on account page.
+
+### Possible user actions
+* User inputs email and password for sign in
+* User clicks sign in button to attempt to sign in
+* User clicks "how to sign up" button to learn how to sign up
+* From the "how to sign up" page, the user can click the "go back" button
+* From the account page, the user can use the hamburger menu to go to other pages/navigate the app
+
+### System actions/reactions
+* The system displays appropriate errors in the case of invalid log-in credentials
+* The system takes the user to their account page in the case of valid sign-in
+* The system takes the user to a page detailing how to sign up
+* The system can return to the sign in page via the "go back" button
+* The system will slide over a menu that links to other app pages when the hamburger is pressed.
