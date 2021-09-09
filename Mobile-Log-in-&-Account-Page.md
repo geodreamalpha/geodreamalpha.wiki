@@ -12,7 +12,7 @@
 ### Prototype Sketch
 Created by Aaron Schwartz
 
-![](https://imgur.com/lurbmWz)
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/images/mobile_sign_in_and_account_page_prototype.jpg]]
 
 ### Data required 
 * User's email and passwords (from Google Firebase).
