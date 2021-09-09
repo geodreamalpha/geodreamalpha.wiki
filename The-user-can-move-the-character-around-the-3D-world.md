@@ -20,7 +20,7 @@ Created by Jake Aldridge
 * Input from user to determine movement direction and view 
 
 ### Possible user actions
-* User clicks and drags mouse to change camera angle
+* User moves the mouse to change the camera angle 
 * User uses WASD to move in a certain direction
 * User presses spacebar/shift/ctrl to jump/sprint/crouch.  
 
