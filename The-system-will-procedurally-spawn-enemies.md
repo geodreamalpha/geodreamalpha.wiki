@@ -26,3 +26,4 @@ Created by Tyler Anderson
 * before spawning an enemy, the system will verify that the maximum number of enemies to allow on map has not been exceeded.
 * when enemy spawns, the system will clamp the enemy's position to any currently active/ loaded map chunk (to prevent falling).
 * Before enemy spawns, the system will create a range, starting at a specified distance away from the user, to spawn the enemy in (to prevent spawning near the user or inside the user).
+* Before enemy spawns, the system will use a mechanism which positions the enemy directly on the map (to prevent enemy from spawning inside the map).
