@@ -7,8 +7,7 @@ Created by Nick Preston
 img go here
 
 ### Data required 
-* User's email (from Google Firebase).
-* User's password (from Google Firebase).
+* Save game data
 
 ### Possible user actions
 * User clicks sign in button
