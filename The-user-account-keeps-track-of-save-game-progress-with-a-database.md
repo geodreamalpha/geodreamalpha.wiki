@@ -13,5 +13,6 @@ Created by Nick Preston
 * User clicks save game button
 
 ### System actions/reactions
+* The system displays an options menu with a save game button
 * The system saves the game to the cloud (Google Firebase)
 * The system responds with a save game error due to user not authenticated
