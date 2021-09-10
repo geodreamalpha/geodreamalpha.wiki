@@ -16,9 +16,8 @@ Created by Nick Preston
 img go here
 
 ### Data required 
-* User's email and passwords (from Google Firebase).
-* Information about how to sign up for the game via desktop.
-* User's account username and companion stats to display on account page.
+* User's email (from Google Firebase).
+* User's password (from Google Firebase).
 
 ### Possible user actions
 * User inputs email and password for sign in
