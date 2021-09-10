@@ -16,7 +16,7 @@ Created by Tyler Anderson
 
 ### Data required 
 * a perlin noise texture or open simplex noise texture that is generated before gameplay from a seed value.
-* the position of the player (indicating when to load new chunks of the map)
+* the position of the user (indicating when to load new chunks of the map)
 * biome templates/ blueprints which describe precisely how to load heightmap data, texture splatmaps, grass detail and tree prototypes for a new chunk.
 
 ### Possible user actions
