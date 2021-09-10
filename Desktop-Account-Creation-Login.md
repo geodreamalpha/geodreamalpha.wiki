@@ -7,6 +7,7 @@
 * The user tries to create an account that already exists and receives an error
 * The user tries to create an account but their chosen password is too weak
 * The user tries to create an account but their email is invalid
+* The user tries to login with invalid credentials
 
 ### Prototype Sketch
 Created by Nick Preston
