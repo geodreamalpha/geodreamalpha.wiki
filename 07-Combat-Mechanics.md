@@ -1,5 +1,6 @@
 ### Feature Descriptions
 
+* The system will provide combat gameplay mechanics to interact with enemies in real time
 * The player is able to fight enemies in real time
 * This includes the ability to move around enemies, and use a weapon to damage them
 ### Scenarios
