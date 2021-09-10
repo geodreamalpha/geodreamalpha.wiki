@@ -1,8 +1,8 @@
-## Feature Descriptions
+### Feature Descriptions
 * The user can create an account on the desktop app
 * The user can log into their account on the desktop app
 
-## Scenarios
+### Scenarios
 * The user successfuly creates a new account
 * The user tries to create an account that already exists and receives an error
 * The user tries to create an account but their chosen password is too weak
