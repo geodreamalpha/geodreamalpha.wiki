@@ -1,5 +1,6 @@
 ### Feature Descriptions
 
+* The system will create a randomly generated field to encourage replayability
 * the user can explore a vast, 3D world with an acceptible amount of detail: trees, grass, plants, mountains and environmental sounds/ music designed to emerse the user in a fantasy environment.
 * the user can walk infinitely in any direction because the map will repeat itself (Overflow exceptions will be accounted for).
 
