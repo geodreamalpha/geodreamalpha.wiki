@@ -5,8 +5,7 @@
 ### Prototype Sketch
 Created by Nick Preston
 
-img go here
-
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/images/user-saves-game-prototype.jpg]]
 ### Data required 
 * Save game data
 
