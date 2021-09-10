@@ -11,15 +11,8 @@ img go here
 * Save game data
 
 ### Possible user actions
-* User clicks sign in button
-* User signs in with email address and password
-* User clicks sign up button
-* User registers for an account using their email address and password
-* User clicks the go back button
+* User clicks save game button
 
 ### System actions/reactions
-* The system takes the user to the sign in page
-* The system takes the user to the account creation page
-* The system displays appropriate errors in the case of invalid log-in credentials
-* The system displays appropriate errors in the case of invalid sign up information
-* The system can return to the main page via the "go back" button
+* The system saves the game to the cloud (Google Firebase)
+* The system responds with a save game error due to user not authenticated
