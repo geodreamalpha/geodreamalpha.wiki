@@ -13,7 +13,7 @@
 ### Prototype Sketch
 Created by Nick Preston
 
-img go here
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/images/desktop-account-creation-login.jpg]]
 
 ### Data required 
 * User's email (from Google Firebase).
