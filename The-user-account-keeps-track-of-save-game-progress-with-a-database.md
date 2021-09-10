@@ -1,5 +1,6 @@
 ### Scenarios
 * The user successfully saves their game progress
+* The user is not authenticated and cannot save their game
 
 ### Prototype Sketch
 Created by Nick Preston
