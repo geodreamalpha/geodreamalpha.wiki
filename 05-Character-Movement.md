@@ -1,5 +1,6 @@
 ### Feature Descriptions
 
+* The user can move the character around the 3D world
 * The player is able to move their character around within the game environment
 * This movement includes moving the characters position, and changing the camera angle to view the environment in real-time
 
