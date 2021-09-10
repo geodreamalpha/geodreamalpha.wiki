@@ -20,8 +20,7 @@ Created by Tyler Anderson
 * random number generator (to add variability)
 
 ### Possible user actions
-* user can walk/ run in any direction
-Note: the user can perform many other actions during gameplay but the walk/ run action is the only user input that will affect how an enemy spawns.  Other actions are described elsewhere.
+* user can walk/ run in any direction.  Note: the user can perform many other actions during gameplay but the walk/ run action is the only user input that will affect how an enemy spawns.  Other actions are described elsewhere.
 
 ### System actions/reactions
 * before spawning an enemy, the system will verify that the maximum number of enemies to allow on map has not been exceeded.
