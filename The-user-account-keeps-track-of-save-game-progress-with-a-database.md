@@ -10,7 +10,7 @@ Created by Nick Preston
 * Save game data
 
 ### Possible user actions
-* User clicks save game button
+* User clicks the save game button
 
 ### System actions/reactions
 * The system displays an options menu with a save game button
