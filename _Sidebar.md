@@ -23,6 +23,7 @@
 <li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/The-user-can-log-into-their-account-and-access-pertinent-account-info-on-the-desktop-app" rel="nofollow">The user can log into their account and access pertinent account info on the desktop app</a></li>
 <li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/The-desktop-app-will-reflect-stat-increases-from-the-mobile-app" rel="nofollow">The desktop app will reflect stat increases from the mobile app</a></li>
 <li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/The-system-will-create-a-randomly-generated-field-to-encourage-replayability" rel="nofollow">The system will create a randomly generated field to encourage replayability</a></li>
+<li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/The-system-will-procedurally-spawn-enemies">The system will procedurally spawn enemies</a></li>
 <li><a href="https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/The-user-can-move-the-character-around-the-3D-world">The user can move the character around the 3D world</a></li>
 </ul>
 </details>
