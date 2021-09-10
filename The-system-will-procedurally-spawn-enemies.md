@@ -4,7 +4,7 @@
 ### Scenarios
 * User walks/ runs through the map.  While user is moving, enemies of various types and levels will spawn at varying positions.
 * While user is moving, enemy spawns in the same position as user, thus creating a weird physics abnormality.
-* while user is moving, enemy spawns inside the map which causes weird physics abnormalities.
+* while user is moving, enemy spawns inside the map which causes a weird physics abnormality.
 * while user is moving, enemy spawns over a removed chunk of map, and falls.
 
 ### Prototype Sketch
