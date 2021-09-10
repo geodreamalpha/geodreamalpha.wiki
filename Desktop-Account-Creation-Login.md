@@ -24,6 +24,7 @@ img go here
 * User signs in with email address and password
 * User clicks sign up button
 * User registers for an account using their email address and password
+* User clicks the go back button
 
 ### System actions/reactions
 * The system takes the user to the sign in page
