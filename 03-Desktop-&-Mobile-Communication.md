@@ -28,10 +28,11 @@ This page describes the requirements of the mobile and desktop applications to b
 See [Desktop Account Creation](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/01-Desktop-Account-Creation-Login)
 
 ### System actions/reactions
+* The system must connect to Firebase and verify a valid connection when opening the desktop or mobile applications. Once successfully connected, a login page is shown to the user. 
+* If a valid connection cannot be established, an error page is shown. 
+* The system must handle sessions in a way that allows users to be logged onto the mobile and desktop apps simultaneously. If the user is logged onto the desktop already, the user must be able to log into the mobile application also. 
 
-* Upon login to the desktop app, the system connects to Firebase and authenticates the user 
-* Upon login to the mobile app, the system similarly connects to Firebase and authenticates the user 
-* The system must handle sessions in a way that allows users to be logged onto the mobile and desktop apps simultaneously. 
-* The system must display an error message if network connectivity is lost before the user can be logged in 
-* On the desktop app, if network activity is lost during gameplay, the system can allow gameplay to continue and attempt to save later. 
-* Network activity cannot be lost on the mobile app, as the map and gameplay elements depend on location data. In this scenario, an error will be displayed and the game will be paused until connectivity is restored. 
+### Non-functional 
+
+* The desktop application requires network connectivity at launch in order to authenticate the user, but should gracefully handle network connectivity loss within gameplay and allow stats to be saved asynchronously. 
+* The mobile application requires connectivity at all times due to location-integrated functionality. If the connection is lost, the screen will be dimmed with a diologue prompting the user to restore network connectivity. 
