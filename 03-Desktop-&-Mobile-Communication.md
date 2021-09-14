@@ -1,3 +1,5 @@
+This page describes the requirements of the mobile and desktop applications to be able to communicate authentication and stats across platforms. 
+
 ### Feature Descriptions 
 * A user account must be able to log the user in for both the mobile and desktop apps
 * Any changes that are made to the user's account must similarly be reflected across both platforms 
