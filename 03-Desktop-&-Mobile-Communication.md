@@ -31,6 +31,8 @@ _See [Desktop Account/Login ](https://github.com/UNCW-CSC-450/software-engineeri
 * User's current health
 * User's stats [specific fields to-be-decided]
 * Registration date
+* [Stats] Strength 
+* [Stats] Speed
 
 ### Possible User Actions: 
 See [Desktop Account Creation](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/01-Desktop-Account-Creation-Login)
