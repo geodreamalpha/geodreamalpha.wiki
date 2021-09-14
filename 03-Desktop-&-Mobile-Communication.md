@@ -5,13 +5,17 @@ This page describes the requirements of the mobile and desktop applications to b
 * Any changes that are made to the user's account must similarly be reflected across both platforms 
 * The user's stats must be stored in the cloud so that they can be accessed on mobile and on desktop. 
 
+### Prototype Sketch 
+
+![](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/images/mobile-firebase-splash.jpg?raw=true)
+_This prototype demonstrates how the application should handle firebase connectivity issues. See [Mobile Login/Account Creation](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/08-Mobile-Log-in-&-Account-Page) for detailed login/registration prototypes_
+
 ### Scenarios
 
-* The user logs on to the mobile app to see their updated stats from the desktop app
-* The user logs onto the desktop app to see their updated stats from the mobile app
-* The user changes their password on the mobile app and then logs onto the desktop app
-* The user changes their password on the desktop app and then logs onto the mobile app
-
+* Firebase mobile app synchronization/connection is succesful and user is able to log in or register. 
+* Firebase authentication/synchronization is succesful on desktop and user is able to log in or register. 
+* Firebase connection fails on startup for desktop or mobile app, and user is shown an error page. 
+* Connection is lost during mobile gameplay, and user is shown a prompt to restore network connectivity. 
 
 ### Architecture 
 
