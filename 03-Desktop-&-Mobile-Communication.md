@@ -45,7 +45,7 @@ See [Desktop Account Creation](https://github.com/UNCW-CSC-450/software-engineer
 ### Non-functional 
 
 * The desktop application requires network connectivity at launch in order to authenticate the user, but should gracefully handle network connectivity loss within gameplay and allow stats to be saved asynchronously. (See [Save Game Data](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/02-Game-Save-Data) for prototypes and more info). 
-* The mobile application requires connectivity at all times due to location-integrated functionality. If the connection is lost, the screen will be dimmed with a diologue prompting the user to restore network connectivity. The mobile application will save automatically as stats change during gameplay. 
+* The mobile application will display a notification informing the user if connectivity is lost. The data will be saved as soon as the user is back online.  
 
 ### Implementation details 
 * Currently in prototyping stage. Implementation details will be documented here as development progresses. 
