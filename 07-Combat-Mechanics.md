@@ -2,6 +2,7 @@
 * Again, I know nothing about Unity, but does Unity provide you with object collision detection and is that how you determine a hit?
 * How much effort is involved to update the combat mechanics if you introduce new enemy models?
 * I think it's likely you can separate the portion of the UI that handles model movement and combat from the part of the UI that displays user stats?
+* What feedback does the user receive to know if they hit (or were hit)?
 
 ### Feature Descriptions
 
