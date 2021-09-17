@@ -3,6 +3,7 @@
 * How does a user get to the Login screen?
 * Does the game remember you once you are logged in? Does it remember you forever? 
 * What if you change the login on the desktop app -- is the user logged out of the mobile app?
+* Where does one logout?
 
 
 ### Feature Descriptions
