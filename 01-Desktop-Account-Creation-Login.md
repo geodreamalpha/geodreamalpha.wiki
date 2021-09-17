@@ -1,4 +1,4 @@
-### Dr. L remarks
+### Dr. Layman comments
 * Looks good!
 * How does a user get to the Login screen?
 * Does the game remember you once you are logged in? Does it remember you forever? 
