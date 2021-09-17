@@ -3,6 +3,8 @@
 * What, exactly, is "save game data?" Is that something you have to decide on, or something furnished by Unity?
 * When a user saves their game, is that data stored locally on their computer, or should some part of it be stored in the cloud?
 * How can the user "load game data?"
+* How do you start a New Game? 
+* Do you save progress and position in the game somehow?
 
 ### Scenarios
 * The user successfully saves their game progress
