@@ -1,3 +1,10 @@
+### Dr. L remarks
+* Looks good!
+* How does a user get to the Login screen?
+* Does the game remember you once you are logged in? Does it remember you forever? 
+* What if you change the login on the desktop app -- is the user logged out of the mobile app?
+
+
 ### Feature Descriptions
 * The user can create an account on the desktop app
 * The user can log into their account on the desktop app
