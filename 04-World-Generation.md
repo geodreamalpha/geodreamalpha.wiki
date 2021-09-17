@@ -1,3 +1,7 @@
+### Dr. Layman comments
+* How does the procedural generation interact with the concept of a saved game? If I save a game, and load it back up, what does that look like to the user? Are they in the same position/orientation on the same map as when saved?
+
+
 ### Feature Descriptions
 
 * The system will create a randomly generated field to encourage replayability
