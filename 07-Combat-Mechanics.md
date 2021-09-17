@@ -4,6 +4,7 @@
 * I think it's likely you can separate the portion of the UI that handles model movement and combat from the part of the UI that displays user stats?
 * What feedback does the user receive to know if they hit (or were hit)?
 * What is the goal of the game? To explore and hit things? What is your notion of progress?
+* How are health and stamina replenished?
 
 ### Feature Descriptions
 
