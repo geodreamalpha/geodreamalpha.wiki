@@ -1,3 +1,9 @@
+### Dr. Layman comments
+* How does one get to this screen?
+* What, exactly, is "save game data?" Is that something you have to decide on, or something furnished by Unity?
+* When a user saves their game, is that data stored locally on their computer, or should some part of it be stored in the cloud?
+* How can the user "load game data?"
+
 ### Scenarios
 * The user successfully saves their game progress
 * The user is not authenticated and cannot save their game
