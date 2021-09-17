@@ -1,3 +1,7 @@
+### Dr. Layman comments
+* You can obviously go nuts with your algorithm. Start simple and make sure EVERYTHING works, then have fun expanding the algorithm.
+* Implicit in some of these prototypes is the creation of visual and potentially audio assets for the game. That effort should be reflected in your user stories. Again, you could go nuts with the assets, but start simple.
+
 ### Feature Descriptions
 * the System will load certain types of enemies near the user at certain times depending on an algorithm with several inputs.
 
