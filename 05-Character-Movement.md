@@ -1,3 +1,6 @@
+### Dr. Layman comments
+* Looks good. I don't know anything about Unity, but one thing I wonder about is what if someone Jumps and Crouches at the same time?
+
 ### Feature Descriptions
 
 * The user can move the character around the 3D world
