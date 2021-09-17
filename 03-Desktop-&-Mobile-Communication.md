@@ -1,5 +1,10 @@
 This page describes the requirements of the mobile and desktop applications to be able to communicate authentication and stats across platforms. 
 
+### Dr. Layman comments
+* You can test for connectivity, but the only true test is whether the transaction succeeded or not. 
+* Firebase provides asynchronous caching of data in its libraries, so that is helpful.
+* The real challenge you will have from a data design standpoint is if the mobile app and desktop app's shared data becomes out of sync. You will need to a) detect that things are out of sync, and b) devise an algorithm to resolve conflicts.
+
 ### Feature Descriptions 
 * A user account must be able to log the user in for both the mobile and desktop apps
 * Any changes that are made to the user's account must similarly be reflected across both platforms 
