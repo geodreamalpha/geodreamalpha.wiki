@@ -1,3 +1,6 @@
+### Dr. Layman comments
+* Same comments as for (09 Mobile Strength Minigame)[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/09-Mobile-Strength-Minigame], except this one isn't an awful game. I'd much rather see this than the strength one.
+
 ### Feature Descriptions
 
 * The mobile app system will provide other kinds of challenges (i.e. "Walk one mile") to the user
