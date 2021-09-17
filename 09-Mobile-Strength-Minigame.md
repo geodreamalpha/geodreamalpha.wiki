@@ -1,3 +1,8 @@
+### Dr. Layman notes
+* This is the worst minigame ever
+* Is there a limit on the number of times this game can be played in a given time period, and thus the number of powerups?
+* What is the impact of "powering up" a companion on the rest of the system, especially the desktop app?
+
 ### Feature Descriptions
 
 * The mobile app system will provide minigame(s) to the user
