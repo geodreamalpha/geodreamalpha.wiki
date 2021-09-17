@@ -1,3 +1,7 @@
+### Dr. Layman comments
+* Is it _necessary_ that the user have the desktop game installed to have the mobile game?
+* It is worth considering that a user may play the mobile game first or the desktop game first. You will have to handle this when syncing data and in any assumptions when loading data on startup of either app.
+
 ### Feature Descriptions
 
 * The user can log into their account and access pertinent account info on the mobile app
