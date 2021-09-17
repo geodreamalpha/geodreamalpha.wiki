@@ -1,3 +1,7 @@
+### Dr. Layman comments
+* Again, I know nothing about Unity, but does Unity provide you with object collision detection and is that how you determine a hit?
+* How much effort is involved to update the combat mechanics if you introduce new enemy models?
+
 ### Feature Descriptions
 
 * The system will provide combat gameplay mechanics to interact with enemies in real time
