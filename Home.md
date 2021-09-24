@@ -16,6 +16,13 @@ Quality Assurance - Nick Preston nmp6021@uncw.edu
 Developer - Jake Aldridge jsa5664@uncw.edu  
 Developer - Blake Ottinger bio8674@uncw.edu  
 
+## Prototypes
+
+For prototypes, see each of the linked pages in the sidebar. Each page (of pages 1-10) contains the appropriate prototype(s).
+
+## Architecture
+
+See [Page 11 - Architecture.](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/11-Architecture)
 
 ## Feature List
 
