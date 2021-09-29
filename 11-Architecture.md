@@ -1,14 +1,14 @@
 # UML Component Diagram
 
-[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/Documentation/UML_component_diagram_v2.jpg]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/UML_component_diagram_v2.jpg]]
 
 # Technology Stack Diagram
 
-[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/Documentation/technology_stack_diagram.jpg]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/technology_stack_diagram.jpg]]
 
 # Domain Model
 
-[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/Documentation/domain_model.png]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/domain_model.png]]
 
 # Components Assigned
 
