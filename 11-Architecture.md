@@ -39,6 +39,9 @@
 [[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/firebase_connector_desktop_component.jpg]]
 [[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/player_character_component.jpg]]
 [[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/combat_system_component.jpg]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/Terrain_Generator_Component.jpg]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/Enemy_Spawner_Component.jpg]]
+
 
 ## Mobile
 [[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/firebase_connector_mobile_component.jpg]]
