@@ -16,7 +16,7 @@
 ### Prototype Sketch
 Created by Aaron Schwartz
 
-[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/images/strength_minigame_prototype.jpg]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/prototypes/strength_minigame_prototype.jpg]]
 
 ### Data required 
 * User's companion stat to display on account page.
