@@ -1,9 +1,3 @@
-### Dr. Layman comments
-* How does the procedural generation interact with the concept of a saved game? If I save a game, and load it back up, what does that look like to the user? Are they in the same position/orientation on the same map as when saved?
-* What is that box in the lower left? What does it do?
-* Generally speaking, how does the user access/navigate to different parts of the Desktop app, like Login, Loading Saved Games, Saving Games, and playing the Main Game?
-
-
 ### Feature Descriptions
 
 * The system will create a randomly generated field to encourage replayability
@@ -33,3 +27,8 @@ Created by Tyler Anderson
 * system prevents user from  falling off the edge of the map should the adjacent chunks fail to load or take too long to load.
 * System resets its position values (player/ enemy/ chunk positions) once the map repeats itself to prevent overflow exceptions.
 * System loads new chunks and deletes old chunks accordingly after detecting that the user has reached a specific position on the map.
+
+### Dr. Layman comments
+* How does the procedural generation interact with the concept of a saved game? If I save a game, and load it back up, what does that look like to the user? Are they in the same position/orientation on the same map as when saved?
+* What is that box in the lower left? What does it do?
+* Generally speaking, how does the user access/navigate to different parts of the Desktop app, like Login, Loading Saved Games, Saving Games, and playing the Main Game?
