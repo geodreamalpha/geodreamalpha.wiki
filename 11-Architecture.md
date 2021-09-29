@@ -32,13 +32,15 @@
 **NOTE:** This looks like a very large amount of components for Aaron Schwartz, but the workload for the app is estimated to be much lower than Unity. If this proves to not be the case, we will distribute the app components more evenly, but as it stands, many of the mobile components are very straightforward and are not anticipated to take much time.
 
 # Component Pages
-
-[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/combat_system_component.jpg]]
-[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/data_manager_desktop_component.jpg]]
-[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/data_manager_mobile_component.jpg]]
-[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/firebase_connector_desktop_component.jpg]]
-[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/firebase_connector_mobile_component.jpg]]
+## Desktop
 [[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/login_system_desktop_component.jpg]]
-[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/player_character_component.jpg]]
 [[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/user_manager_desktop_component.jpg]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/data_manager_desktop_component.jpg]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/firebase_connector_desktop_component.jpg]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/player_character_component.jpg]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/combat_system_component.jpg]]
+
+## Mobile
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/firebase_connector_mobile_component.jpg]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/data_manager_mobile_component.jpg]]
 [[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/components/walking_challenge_component.jpg]]
