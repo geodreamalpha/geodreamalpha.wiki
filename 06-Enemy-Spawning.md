@@ -14,7 +14,7 @@
 ### Prototype Sketch
 Created by Tyler Anderson
 
-[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/images/Procedurally%20Spawned%20Enemies%20Sketch.jpg]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/prototypes/Procedurally%20Spawned%20Enemies%20Sketch.jpg]]
 
 ### Data required 
 * a perlin noise or open simplex noise texture that is generated before gameplay from a seed value.
