@@ -19,7 +19,7 @@
 ### Prototype Sketch
 Created by Tyler Anderson
 
-[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/images/Procedural%20Map%20UI%20Sketch.jpg]]
+[[https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/prototypes/Procedural%20Map%20UI%20Sketch.jpg]]
 
 ### Data required 
 * a perlin noise texture or open simplex noise texture that is generated before gameplay from a seed value.
