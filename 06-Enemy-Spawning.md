@@ -1,7 +1,3 @@
-### Dr. Layman comments
-* You can obviously go nuts with your algorithm. Start simple and make sure EVERYTHING works, then have fun expanding the algorithm.
-* Implicit in some of these prototypes is the creation of visual and potentially audio assets for the game. That effort should be reflected in your user stories. Again, you could go nuts with the assets, but start simple.
-
 ### Feature Descriptions
 * the System will load certain types of enemies near the user at certain times depending on an algorithm with several inputs.
 
@@ -31,3 +27,8 @@ Created by Tyler Anderson
 * when enemy spawns, the system will clamp the enemy's position to any currently active/ loaded map chunk (to prevent falling).
 * Before enemy spawns, the system will create a range, starting at a specified distance away from the user, to spawn the enemy in (to prevent spawning near the user or inside the user).
 * Before enemy spawns, the system will use a mechanism which positions the enemy directly on the map (to prevent enemy from spawning inside the map).
+
+### Dr. Layman comments
+* You can obviously go nuts with your algorithm. Start simple and make sure EVERYTHING works, then have fun expanding the algorithm.
+* Implicit in some of these prototypes is the creation of visual and potentially audio assets for the game. That effort should be reflected in your user stories. Again, you could go nuts with the assets, but start simple.
+### yeah, you're absolutely right about that.  But these assets will be downloaded from the Unity Asset Store and are planned to be simple.
