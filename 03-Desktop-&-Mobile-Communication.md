@@ -15,10 +15,10 @@ This page describes the requirements of the mobile and desktop applications to b
 
 ### Prototype Sketch 
 _Prototype Sketch by Blake Ottinger_
-![](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/images/mobile-firebase-splash.jpg?raw=true)
+![](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/prototypes/mobile-firebase-splash.jpg?raw=true)
 _This prototype demonstrates how the application should handle firebase connectivity issues. See [Mobile Login/Account Creation](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/08-Mobile-Log-in-&-Account-Page) for detailed login/registration prototypes_
 
-![](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/images/Desktop-Splash-Firebase.jpg?raw=true)
+![](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/blob/main/docs/prototypes/Desktop-Splash-Firebase.jpg?raw=true)
 _See [Desktop Account/Login ](https://github.com/UNCW-CSC-450/software-engineering-team-project-7-foot-leprechauns/wiki/01-Desktop-Account-Creation-Login) for detailed login and registration prototypes_
 
 ### Architecture 
