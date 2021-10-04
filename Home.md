@@ -2,7 +2,7 @@ WELCOME TO THE 7 FOOT LEPRECHAUNS GITHUB WIKI
 
 ## Project Description
 
-Our project is a throwback _real-time_ ~~turn-based~~ 3D RPG made with Unity coupled with a companion mobile app. The game will provide entertainment through an interesting world and challenging _enemies_ ~~bosses~~. The mobile app will connect to the desktop game to allow the player to level up a companion character on the go through simple minigames and walking challenges.
+Our project is a throwback real-time 3D RPG made with Unity coupled with a companion mobile app. The game will provide entertainment through an interesting world and challenging enemies. The mobile app will connect to the desktop game to allow the player to level up a companion character on the go through simple minigames and walking challenges.
 
 ## Team Communication
 
@@ -32,10 +32,9 @@ See [Page 11 - Architecture.](https://github.com/UNCW-CSC-450/software-engineeri
 * The desktop app will reflect stat increases from the mobile app (see below) [Nick Preston & Blake Ottinger]
 
 * The user can move the character around the 3D world [Jake Aldridge]
-* The system will create a randomly generated field ~~and dungeon~~ to encourage replayability [Tyler Anderson]
-* The system will _procedurally spawn enemies_ ~~generate random turn-based encounters~~ [Tyler Anderson & Jake Aldridge]
-* The system will provide combat gameplay mechanics to interact with _enemies in real time_ ~~random encounters~~ [Tyler Anderson & Jake Aldridge]
-* ~~The user will be able to talk/interact with Non-Player Characters (NPCs) [Blake Ottinger]~~
+* The system will create a randomly generated field to encourage replayability [Tyler Anderson]
+* The system will procedurally spawn enemies[Tyler Anderson & Jake Aldridge]
+* The system will provide combat gameplay mechanics to interact with enemies in real time [Tyler Anderson & Jake Aldridge]
 
 * The user can log into their account and access pertinent account info on the mobile app [Aaron Schwartz]
 * The user will be able to view stats of their companion character in the mobile app [Aaron Schwartz]
