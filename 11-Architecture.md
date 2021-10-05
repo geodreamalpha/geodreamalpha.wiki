@@ -27,8 +27,8 @@ The reason the "enemy stats" box isn't connected to save data is because I don't
 
 # Components Assigned
 
-* User Login/Management [Nick Preston]
-* Data Management [Blake Ottinger]
+* User Login/Management [Blake Ottinger]
+* Data Management [Nick Preston]
 * World Generation [Tyler Anderson]
 * Game Mechanics [Jake Aldridge (Player/Combat), Tyler Anderson (Enemy)]
 
