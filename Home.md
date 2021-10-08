@@ -72,3 +72,6 @@ For style checking and docstrings in C#, use VSCode with these extensions:
 https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp  
 https://marketplace.visualstudio.com/items?itemName=k--kato.docomment
 
+#### Java Coding Standards:
+Follow Google's Java Style Guide: https://google.github.io/styleguide/javaguide.html  
+For style checking and docstrings Android Studio will be able to take care of that by default.
