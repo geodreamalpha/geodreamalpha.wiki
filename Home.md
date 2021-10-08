@@ -68,7 +68,8 @@ The desktop application will implement Unity and C# and will make use of free 3D
 C# Coding Standards:
 Follow this to adhere to the coding conventions: https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions
 
-For style checking and docstrings in C#, ues VSCode with these extensions:
+For style checking and docstrings in C#, use VSCode with these extensions:
+
 https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp
 https://marketplace.visualstudio.com/items?itemName=k--kato.docomment
 
