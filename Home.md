@@ -66,8 +66,8 @@ Our project will incorporate both a desktop application (the main game) and a mo
 The desktop application will implement Unity and C# and will make use of free 3D model assets available online. The mobile app will be developed using Android Studio (which implements Java and XML). Additionally, we will handle user accounts and save data storage using Google Firebase.
 
 C# Coding Standards:
-Follow this to adhere to the coding conventions: [https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions]
+Follow this to adhere to the coding conventions: (https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
 For style checking and docstrings in C#, ues VSCode with these extensions:
-[https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp]
-[https://marketplace.visualstudio.com/items?itemName=k--kato.docomment]
+(https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
+(https://marketplace.visualstudio.com/items?itemName=k--kato.docomment)
 
