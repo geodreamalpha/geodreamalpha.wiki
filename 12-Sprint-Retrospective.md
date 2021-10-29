@@ -12,3 +12,13 @@
 3. What will we commit to improving in the next sprint?
 
 * We plan on all starting work much sooner and committing more to being on top of our work load. We all intend to complete the previous user stories this sprint and move on from there.
+
+# Sprint 2 Retrospective
+
+1. What went well in the sprint?
+
+2. What could be improved? 
+
+3. What will we commit to improving in the next sprint?
+
+
