@@ -75,3 +75,8 @@ https://marketplace.visualstudio.com/items?itemName=k--kato.docomment
 #### Java Coding Standards:
 Follow Google's Java Style Guide: https://google.github.io/styleguide/javaguide.html  
 For style checking and docstrings Android Studio will be able to take care of that by default.
+
+#### End-to-End QA Testing
+AltUnity Tester:  
+https://altom.com/testing-tools/altunitytester/?id=unity  
+Tutorial: https://youtu.be/L4yAgv8Jc8s
