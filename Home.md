@@ -80,3 +80,8 @@ For style checking and docstrings Android Studio will be able to take care of th
 AltUnity Tester  
 https://altom.com/testing-tools/altunitytester/?id=unity  
 Tutorial: https://youtu.be/L4yAgv8Jc8s
+
+#### Continuous Integration
+We use CircleCI to handle continuous integration testing for the Android mobile project. 
+https://app.circleci.com
+These tests will run on every commit or merge to main. Results can be accessed from the CircleCI console. 
