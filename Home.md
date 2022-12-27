@@ -4,7 +4,7 @@ WELCOME TO THE 7 FOOT LEPRECHAUNS GITHUB WIKI
 
 Our project is a throwback real-time 3D RPG made with Unity coupled with a companion mobile app. The game will provide entertainment through an interesting world and challenging enemies. The mobile app will connect to the desktop game to allow the player to level up a companion character on the go through simple minigames and walking challenges.
 
-## Video Demonstration of the finished project
+## Video Demonstration of the Finished Project
 https://www.youtube.com/watch?v=n44iLSuNpYE&t=1s
 
 ## Team Communication
