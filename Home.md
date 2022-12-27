@@ -84,4 +84,7 @@ Tutorial: https://youtu.be/L4yAgv8Jc8s
 #### Continuous Integration
 We use CircleCI to handle continuous integration testing for the Android mobile project. 
 https://app.circleci.com
-These tests will run on every commit or merge to main. Results can be accessed from the CircleCI console. 
+These tests will run on every commit or merge to main. Results can be accessed from the CircleCI console.
+
+##Video Demonstration of the finished project
+https://www.youtube.com/watch?v=n44iLSuNpYE&t=1s
